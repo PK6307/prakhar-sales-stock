@@ -1,0 +1,5 @@
+{
+  "name": "StockFlow - Inventory & Billing",
+  "description": "A comprehensive stock management and billing system for tracking parts, managing reorders, and generating customer invoices.",
+  "requestFramePermissions": []
+}
